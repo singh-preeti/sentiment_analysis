@@ -1,41 +1,51 @@
 product_id,product_name,review,rating
 1,Headphones,Amazing sound quality and very comfortable,5
 2,Headphones,Bad battery life and disconnects,1
-3,Headphones,Average quality for the price,3
-4,Cable,Great cable very durable,5
-5,Cable,Stopped working after two weeks,1
-6,Cable,Works fine nothing special,3
-7,Phone Case,Excellent protection and design,5
-8,Phone Case,Too thick and awkward to hold,1
-9,Phone Case,Does the job okay,3
-10,Laptop Stand,Perfect design improved my posture,5
-11,Laptop Stand,Not stable for heavy laptops,1
-12,Laptop Stand,Good for the price,3
-13,Keyboard,Amazing typing experience,5
-14,Keyboard,Too loud for office,1
-15,Keyboard,Standard keyboard works fine,3
-16,Monitor Arm,Excellent quality and stable,5
-17,Monitor Arm,Parts missing from box,1
-18,Monitor Arm,Works okay satisfactory,3
-19,Webcam,Perfect video quality,5
-20,Webcam,Autofocus not reliable,1
-21,Webcam,Basic webcam for basic use,3
-22,SSD,Lightning fast transfer speeds,5
-23,SSD,Overheats after long use,1
-24,SSD,Good storage solution,3
-25,Lamp,Great brightness very happy,5
-26,Lamp,Flickering issue annoying,1
-27,Lamp,Decent lamp good lighting,3
-28,Mouse Pad,Large and comfortable,5
-29,Mouse Pad,Cheap wears out quickly,1
-30,Mouse Pad,Basic pad works,3
-31,Speaker,Amazing sound quality,5
-32,Speaker,Bluetooth keeps dropping,1
-33,Speaker,Decent for casual use,3
-34,Microphone,Studio quality clear audio,5
-35,Microphone,Not working poor quality,1
-36,Microphone,Standard microphone works,3
-37,Hub,Works great with all devices,5
-38,Hub,One port stopped working,1
-39,Hub,Basic hub does the job,3
-40,Card,Super fast very reliable,5
+3,Headphones,Excellent product highly recommend,5
+4,Headphones,Terrible waste of money,1
+5,Cable,Great cable very durable,5
+6,Cable,Stopped working after two weeks,1
+7,Cable,Perfect quality best purchase,5
+8,Cable,Poor quality breaks easily,1
+9,Phone Case,Excellent protection and design,5
+10,Phone Case,Too thick and awkward to hold,1
+11,Phone Case,Love this case amazing,5
+12,Phone Case,Terrible case does not fit,1
+13,Laptop Stand,Perfect design improved my posture,5
+14,Laptop Stand,Not stable for heavy laptops,1
+15,Laptop Stand,Best stand ever very happy,5
+16,Laptop Stand,Unstable and cheap quality,1
+17,Keyboard,Amazing typing experience,5
+18,Keyboard,Too loud for office,1
+19,Keyboard,Excellent keyboard best ever,5
+20,Keyboard,Awful keyboard bad quality,1
+21,Monitor Arm,Excellent quality and stable,5
+22,Monitor Arm,Parts missing from box,1
+23,Monitor Arm,Perfect monitor arm very satisfied,5
+24,Monitor Arm,Defective does not work,1
+25,Webcam,Perfect video quality,5
+26,Webcam,Autofocus not reliable,1
+27,Webcam,Fantastic webcam great quality,5
+28,Webcam,Broken does not function,1
+29,SSD,Lightning fast transfer speeds,5
+30,SSD,Overheats after long use,1
+31,SSD,Incredible speed very happy,5
+32,SSD,Faulty product stopped working,1
+33,Lamp,Great brightness very happy,5
+34,Lamp,Flickering issue annoying,1
+35,Lamp,Wonderful lamp excellent brightness,5
+36,Lamp,Defective broken lamp,1
+37,Speaker,Amazing sound quality,5
+38,Speaker,Bluetooth keeps dropping,1
+39,Speaker,Fantastic speaker love it,5
+40,Speaker,Terrible speaker no sound,1
+41,Microphone,Studio quality clear audio,5
+42,Microphone,Not working poor quality,1
+43,Microphone,Perfect microphone excellent recording,5
+44,Microphone,Bad microphone no good,1
+45,Hub,Works great with all devices,5
+46,Hub,One port stopped working,1
+47,Hub,Excellent hub very reliable,5
+48,Hub,Broken hub does not work,1
+49,Card,Super fast very reliable,5
+50,Card,Fails constantly unusable,1
