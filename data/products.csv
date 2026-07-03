@@ -1,0 +1,41 @@
+product_id,product_name,review,rating
+1,Wireless Headphones,Great sound quality and very comfortable to wear for long hours,5
+2,Wireless Headphones,Poor battery life and the bluetooth keeps disconnecting,1
+3,Wireless Headphones,Average quality but decent price,3
+4,USB-C Cable,This cable is amazing Fast charging and durable,5
+5,USB-C Cable,Stopped working after two weeks,1
+6,USB-C Cable,Works fine nothing special,3
+7,Phone Case,Excellent protection and beautiful design,5
+8,Phone Case,The case is too thick and awkward to hold,2
+9,Phone Case,Does what its supposed to do,3
+10,Laptop Stand,Perfect ergonomic design improved my posture significantly,5
+11,Laptop Stand,Not stable enough for heavier laptops,2
+12,Laptop Stand,Its okay for the price point,3
+13,Mechanical Keyboard,Clicky switches and amazing typing experience,5
+14,Mechanical Keyboard,Too loud and annoying for office use,1
+15,Mechanical Keyboard,Standard keyboard nothing to complain about,3
+16,Monitor Arm,Excellent build quality very stable and adjustable,5
+17,Monitor Arm,Came with parts missing from the box,1
+18,Monitor Arm,Gets the job done satisfactory,3
+19,Webcam,Crystal clear video quality perfect for streaming,5
+20,Webcam,Autofocus is not reliable and focus hunting is annoying,2
+21,Webcam,Basic webcam for basic needs,3
+22,External SSD,Lightning fast transfer speeds incredible performance,5
+23,External SSD,Overheats after extended use major problem,1
+24,External SSD,Good storage solution nothing remarkable,3
+25,Desk Lamp,Great brightness and color temperature very satisfied,5
+26,Desk Lamp,Flickering issue that drove me crazy,2
+27,Desk Lamp,Decent lamp does provide adequate lighting,3
+28,Mouse Pad,Large surface very comfortable for gaming,5
+29,Mouse Pad,Cheap quality wears out quickly,1
+30,Mouse Pad,Basic mouse pad works fine,3
+31,Portable Speaker,Amazing sound quality for such a compact size,5
+32,Portable Speaker,Bluetooth connectivity issues constant dropping,1
+33,Portable Speaker,Decent speaker for casual listening,3
+34,Microphone,Studio quality recording crystal clear audio,5
+35,Microphone,Not working as expected poor quality,2
+36,Microphone,Standard microphone adequate performance,3
+37,USB Hub,Works flawlessly with all my devices,5
+38,USB Hub,One port stopped working after a month,1
+39,USB Hub,Its a basic hub does what you need,3
+40,Memory Card,Super fast read write speeds very reliable,5
