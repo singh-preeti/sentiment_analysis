@@ -1,48 +1,28 @@
-# Sentiment Analysis Application
+# Sentiment Analysis - Simple Version
 
-A simple sentiment analysis application that analyzes product reviews and classifies them as positive, negative, or neutral.
+A very simple sentiment analyzer that learns from product reviews.
 
-## Project Structure
-
-```
-sentiment_analysis/
-├── data/
-│   └── products.csv          # Sample product reviews dataset
-├── src/
-│   ├── data_loader.py        # Load CSV data
-│   ├── preprocessor.py       # Clean and prepare text
-│   └── analyzer.py           # Analyze sentiment
-├── main.py                   # Run the application
-├── requirements.txt          # Python dependencies
-└── README.md                 # This file
-```
-
-## What This App Does
-
-1. **Loads Data**: Reads product reviews from a CSV file
-2. **Cleans Text**: Removes punctuation, converts to lowercase, removes unnecessary words
-3. **Analyzes Sentiment**: Uses a simple machine learning model to classify reviews as:
-   - ⭐ **Positive** (rating 4-5)
-   - ⭐⭐⭐ **Neutral** (rating 3)
-   - ☹️ **Negative** (rating 1-2)
-
-## Installation
+## How to Run
 
 ```bash
-# Install required packages
-pip install -r requirements.txt
-```
+# 1. Install packages
+pip install pandas scikit-learn
 
-## Usage
-
-```bash
-# Run the application
+# 2. Run the app
 python main.py
 ```
 
-## What You'll Learn
+## What It Does
 
-- How to load CSV data with pandas
-- How to clean and prepare text for analysis
-- How to use scikit-learn for machine learning
-- Basic sentiment classification
+- Reads product reviews from a CSV file
+- Learns which reviews are good 😊 or bad 😞
+- Analyzes new reviews and tells you if they're positive or negative
+
+## File Structure
+
+```
+.
+├── data.csv           # Product reviews
+├── main.py            # Main program
+└── README.md          # This file
+```
